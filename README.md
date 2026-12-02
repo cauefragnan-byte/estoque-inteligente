@@ -6,12 +6,13 @@
 
 Projeto acadêmico desenvolvido na Unidade Curricular de **Projeto e Engenharia de Software** — Curso de Ciência da Computação na **Universidade São Judas Tadeu (2026)**.
 
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completo-2EA44F?style=for-the-badge)
 ![Metodologia](https://img.shields.io/badge/Metodologia-Scrum%20%26%20Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white)
 ![ODS 12](https://img.shields.io/badge/ONU-ODS%2012%20Consumo%20Respons%C3%A1vel-BF8B2E?style=for-the-badge)
 ![USJT](https://img.shields.io/badge/Universidade-S%C3%A3o%20Judas%20Tadeu-1B365D?style=for-the-badge)
 
 [Sobre](#-sobre-o-projeto) •
+[Implementação](#-implementação-do-sistema) •
 [Escopo](#-escopo-do-projeto) •
 [Requisitos](#-requisitos-do-sistema) •
 [Protótipo](#-protótipo-de-interface) •
@@ -21,6 +22,8 @@ Projeto acadêmico desenvolvido na Unidade Curricular de **Projeto e Engenharia 
 [Links](#-links-do-projeto)
 
 </div>
+
+> 💡 **Quer ver o sistema funcionando na prática?** Este repositório reúne toda a documentação, modelagem, requisitos, diagramas UML e prototipação do projeto. Para acessar o **código-fonte e a aplicação web funcional**, visite o repositório **[cauefragnan-byte/stock-ia](https://github.com/cauefragnan-byte/stock-ia)**.
 
 ---
 
@@ -38,6 +41,14 @@ O **Stock IA** é um sistema web de gestão inteligente de estoque voltado a **p
   - Planejar reposições de forma mais eficiente com alertas e previsões;
   - Utilizar dados e Inteligência Artificial como apoio à decisão (mantendo a autonomia do usuário);
   - Contribuir com a **ODS 12 da ONU** (*Consumo e Produção Responsáveis*), no contexto de retomada pós-pandemia.
+
+---
+
+## 💻 Implementação do Sistema
+
+A documentação e a modelagem apresentadas neste repositório foram concretizadas na aplicação web funcional do **Stock IA**, disponível em outro repositório:
+
+- 🔗 **[cauefragnan-byte/stock-ia](https://github.com/cauefragnan-byte/stock-ia)** — Aplicação web completa em HTML5, CSS3 e JavaScript puro (com persistência em `localStorage` e integração opcional via Node.js com OpenAI), contendo Dashboard, gestão de produtos, entradas e saídas, central de alertas, análise inteligente e regras booleanas aplicadas ao estoque.
 
 ---
 
@@ -199,10 +210,11 @@ estoque-inteligente/
 
 ## 🔗 Links do Projeto
 
+- 🚀 **[Aplicação Web Funcional (Repositório `stock-ia`)](https://github.com/cauefragnan-byte/stock-ia)**
 - 🎨 **[Protótipo no Figma](https://www.figma.com/make/v6Wq09nRqBJO6YYNZ8bVh4/Stock-IA-prot%C3%B3tipo-simples?t=WQMhngoh7csI2T9i-1)**
 - 📋 **[Quadro Kanban no Trello](https://trello.com/invite/b/6aa333914aad18f2e2552dcc/ATTI78a18060b766c789578aa1fc10b752c00721CB9B/stock-ia-a3-projeto-e-engenharia-de-software)**
 - 📝 **[Documentação no Notion](https://educated-beauty-f0b.notion.site/Stock-IA-Documenta-o-do-Projeto-3d7e1f04a01b80baafaef6cbb0b935b9)**
-- 💻 **[Repositório no GitHub](https://github.com/cauefragnan-byte/estoque-inteligente)**
+- 📚 **[Repositório da Documentação (`estoque-inteligente`)](https://github.com/cauefragnan-byte/estoque-inteligente)**
 
 ---
 
